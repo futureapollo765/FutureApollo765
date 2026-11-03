@@ -1,0 +1,17 @@
+# futureapollo765
+
+**Software Engineering · Robotics · Artificial Intelligence**
+
+Building and exploring systems across software, hardware, and intelligent computing.
+
+### Areas of Interest
+
+`Computer Vision` · `Machine Learning` · `Embedded Systems` · `Robotics` · `Software Development`
+
+### Languages & Technologies
+
+`Python` · `C++` · `Java` · `Swift` · `Git` · `Linux`
+
+---
+
+*We Never Stop Discovering.*
