@@ -1,4 +1,4 @@
-# futureapollo765
+# FutureApollo765
 
 **Software Engineering · Robotics · Artificial Intelligence**
 
