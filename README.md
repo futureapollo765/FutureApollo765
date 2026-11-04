@@ -1,6 +1,6 @@
 # FutureApollo765
 
-**Software Engineering · Robotics · Artificial Intelligence**
+**Software Engineering · Robotics · Artificial Intelligence · Full-Stack Developer · Designer**
 
 Building and exploring systems across software, hardware, and intelligent computing.
 
