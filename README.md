@@ -1,6 +1,6 @@
 # FutureApollo765
 
-**Software Engineering · Robotics · Artificial Intelligence · Full-Stack Developer · Designer**
+**Software & Hardware Engineering · Robotics · Artificial Intelligence · Full-Stack Developer · Designer**
 
 Building and exploring systems across software, hardware, and intelligent computing.
 
@@ -10,7 +10,7 @@ Building and exploring systems across software, hardware, and intelligent comput
 
 ### Languages & Technologies
 
-`Python` · `C++` · `Java` · `Swift` · `C#` · `Web` · `Git`
+`Python` · `C++` · `Java` · `Swift` · `C#` · `Web` · `Git` · `3D Modeling`
 
 ---
 
