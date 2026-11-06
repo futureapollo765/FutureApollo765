@@ -10,7 +10,7 @@ Building and exploring systems across software, hardware, and intelligent comput
 
 ### Languages & Technologies
 
-`Python` · `C++` · `Java` · `Swift` · `C#` · `Web` · `Git` · `3D Modeling`
+`Python` · `C++` · `Java` · `Swift` · `C#` · `Web` · `Git` · `3D Modeling` · `Scratch`
 
 ---
 
